@@ -8,7 +8,6 @@ ATT&CK Sync is...
     - [Proposing Changes](#proposing-changes)
     - [Updating Dependencies](#updating-dependencies)
   - [How Do I Contribute?](#how-do-i-contribute)
-  - [Notice](#notice)
 
 ## Questions and Feedback
 
