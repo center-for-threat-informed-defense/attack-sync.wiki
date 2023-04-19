@@ -1,22 +1,68 @@
-# Pre-requisites
+# Setup
 
-- Python 3.10 or later is recommended for running the scripts in this repository.
-- The following files need to be downloaded and placed in the `data/` directory
-  - `nist800-53-r4-mappings.xlsx` from the [center-for-threat-informed-defense/attack-control-framework-mappings](https://github.com/center-for-threat-informed-defense/attack-control-framework-mappings/tree/main/frameworks/attack_10_1/nist800_53_r4) repository.
-  - `nist800-53-r5-mappings.xlsx` from the [center-for-threat-informed-defense/attack-control-framework-mappings](https://github.com/center-for-threat-informed-defense/attack-control-framework-mappings/tree/main/frameworks/attack_10_1/nist800_53_r5) repository.
+You need Python 3 and [Python Poetry](https://python-poetry.org/docs/#installation) installed. Clone this repository, then run this command in the root directory to create a virtual environment and install dependencies. This is a one-time setup step.
 
-# Run Locally
-
-```bash
-  # Install project requirements (in a virtual environment)
-  pip install -r requirements.txt
-
-  # Download ATT&CK STIX files. This command comes from https://github.com/mitre-attack/mitreattack-python
-  download_attack_stix --stix20 --all -d attack-releases
-
-  # Create ATT&CK changelogs in output/attack-changes/
-  python create_attack_changelogs.py
-
-  # Create Excel file based on previous ATT&CK mapping in output/mapping_diff_attack_v<old_version>-v<new_version>.xlsx
-  python generate_mapping_excel.py
 ```
+poetry install
+```
+
+Now activate the virtual environment in order to have access to the command line tools. You'll need to do this each time you open a new terminal to work on the project.
+
+```
+poetry shell
+```
+
+Install MyPy type stubs:
+
+```
+mypy --install-types
+```
+
+# Workflow
+
+## Download ATT&CK Data
+
+ATT&CK Sync needs to read the ATT&CK data in STIX format. Download all of the STIX files using this command:
+
+```
+download_attack_stix --stix20 --all -d data/attack
+```
+
+This will store all of the data in the `data/attack` subdirectory of this project, which is ignored by Git.
+
+## Build Website
+
+To build the entire ATT&CK Sync site, run:
+
+```
+build-attack-sync
+```
+
+To build a single changelog (useful for development and debugging), use the following command and provide the versions you want to compare. For example, to compare v10.1 with v12.1, run:
+
+```
+python -m attack_sync.changelog_builder v10.1 v12.1
+```
+
+In order to run subsections of the diff, you can specify which domains and object types to include in the output with the `-d` and `-t` flags respectively. Both flags can be accept multiple values (separated by spaces), and the default is to include all values.
+
+```
+python -m attack_sync.changelog_builder v10.1 v12.1 -d enterprise-attack -t techniques software
+```
+
+## View Website
+
+To view the website locally, run the following command:
+
+```
+cd public && python -m http.server
+```
+
+Now you can open your browser to http://localhost:8000 to view the site.
+
+# Debugging Tips
+
+## Log Level
+
+During development and debugging, export the variable `LOGURU_LEVEL` in your environment to change log the level, e.g. `export LOGURU_LEVEL=DEBUG` in order to get more detailed logging.
+
