@@ -30,6 +30,22 @@ download_attack_stix --stix20 --all -d data/attack
 
 This will store all of the data in the `data/attack` subdirectory of this project, which is ignored by Git.
 
+**Important** If you want to download a new ATT&CK release, you must upgrade the `mitreattack-python` library first, e.g.:
+
+```
+$ poetry update mitreattack-python
+Updating dependencies
+Resolving dependencies... (1.8s)
+
+Writing lock file
+
+Package operations: 0 installs, 1 update, 0 removals
+
+  • Updating mitreattack-python (2.0.7 -> 2.0.10)
+```
+
+Then re-execute the `download_attack_stix` command above. It will only download version that it hasn't downloaded previously.
+
 ## Build Website
 
 To build the entire ATT&CK Sync site, run:
