@@ -1,12 +1,5 @@
 # ATT&CK Sync
 
-- [ATT\&CK Sync](#attck-sync)
-  - [Questions and Feedback](#questions-and-feedback)
-  - [Guidance](#guidance)
-    - [Proposing Changes](#proposing-changes)
-    - [Updating Dependencies](#updating-dependencies)
-  - [How Do I Contribute?](#how-do-i-contribute)
-
 Many organizations and cyber defenders, including the [Center for Threat-Informed Defense](https://ctid.mitre-engenuity.org/) (Center), build projects that depend in some way on MITRE ATT&CK®. Some projects map security control frameworks to ATT&CK techniques while others consume ATT&CK data for search and display purposes. These projects typically depend on a specific release of ATT&CK – generally whatever version of ATT&CK was current at the time that the project was being developed. The ATT&CK team has a semiannual release cadence and, as new versions of ATT&CK come out, these projects fall behind and become out-of-date. The ATT&CK team publishes release notes and a script for comparing two versions of ATT&CK, which are a helpful start for consuming ATT&CK upgrades, but leave some room for further efficiencies. This led the Center to consider: how can existing projects be migrated from older versions of ATT&CK to the latest version, and how can this be done in an efficient manner? 
 
 The ATT&CK Sync project has been developed to help address these challenges in order to perform the ATT&CK version migration process more efficiently. The ATT&CK Sync project provides tools and a methodology that organizations can use to implement their own solutions for consuming ATT&CK upgrades and upgrade their existing projects to maintain currency with the latest version of ATT&CK, saving time and effort. By staying up to date on ATT&CK releases, organizations around the world can keep their threat-informed defense timely and relevant to emerging threats.
