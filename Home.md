@@ -20,23 +20,6 @@ While the ATT&CK Sync project is focused on assisting any organization to update
 
 To ground the needs in and applicability to a real-world project, the Center applied the tool and methodology to its existing NIST SP 800-53 mapping repository. Therefore, updated NIST 800-53 mappings (Rev 4 and Rev 5) for ATT&CK v12.1 have also been published.
 
-## Questions and Feedback
+800-53 Case Study
 
-Please submit issues for any technical questions/concerns or contact ctid@mitre-engenuity.org directly for more general inquiries.
-
-Also see the guidance for contributors if are you interested in contributing or simply reporting issues.
-
-## Guidance
-
-### Proposing Changes
-
-- Please open a [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) (PR) against the `main` branch for any desired changes. The PR will be reviewed by the project team.
-- Note that all PR checks must pass to be eligible for merge approval.
-
-## How Do I Contribute?
-
-We welcome your feedback and contributions to help advance ATT&CK Sync. Please see the guidance for
-contributors if are you interested in [contributing or simply reporting issues.](https://github.com/center-for-threat-informed-defense/attack-sync/blob/main/CONTRIBUTING.md)
-
-Please submit [issues](https://github.com/center-for-threat-informed-defense/attack-sync/issues) for any
-technical questions/concerns or contact ctid@mitre-engenuity.org directly for more general inquiries.
+Use Cases & Goals (separate page?)
