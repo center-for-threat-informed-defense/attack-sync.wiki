@@ -68,13 +68,13 @@ python -m attack_sync.changelog_builder v10.1 v12.1 -d enterprise-attack -t tech
 
 ## View Website
 
-To view the website locally, run the following command:
+To view the website locally, run the following command in the project root:
 
 ```
-cd public && python -m http.server
+python -m http.server
 ```
 
-Now you can open your browser to http://localhost:8000 to view the site.
+Now you can open your browser to http://localhost:8000/public to view the site.
 
 # Debugging Tips
 
