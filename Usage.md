@@ -10,12 +10,15 @@ From the home page, users are presented with a simple form. The following inform
 3. Domain - Select ATT&CK product, i.e., Enterprise, ICS, or Mobile.
 4. See Changes - Click this button to see the differences or delta between the selected original and updated versions.
 
-![Example - ATT CK_Sync - ICS](https://user-images.githubusercontent.com/4438591/236341123-886f98b1-daf9-4b92-a6af-9857857313b6.png)
+
+![Example - ATT CK_Sync - ICS](https://user-images.githubusercontent.com/4438591/236341712-176b551b-0cc1-4229-81bb-0708c85cc19c.png)
 
 
-The user is then brought to differences summary displays which are detailed changelogs showing the deltas as a list of changes that can be collapsed or expanded, and highlights text that has been added, changed, or removed.
+The user is then brought to differences summary displays, for different components of the ATT&CK knowledge base, such as Techniques, Groups, and Mitigations. For each, there is an option to "View Details", which results in the presentation of detailed changelogs showing the deltas as a list of changes that can be collapsed or expanded, with red and green shading to highlight text that has been added, changed, or removed.
 
-![ICS_changelog](https://user-images.githubusercontent.com/4438591/236341175-63ed2b75-25e4-4ac9-a46b-eec7d4d21732.png)
+
+![ICS_changelog](https://user-images.githubusercontent.com/4438591/236341863-afb65ea3-474d-4dc9-99e4-a45e34173382.png)
+
 
 
 **User Story**
