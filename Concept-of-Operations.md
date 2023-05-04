@@ -1,12 +1,12 @@
 ## Motivation
 
-The ATT&CK Sync project provides the tools and methodology to keep your internal systems and data in sync with MITRE ATT&CK® releases. For example, if your organization is currently on v10.0 and you want to move to v13.0, then you need would need to consult the ATT&CK release notes not just for the recent version, but also every version in between:
+The ATT&CK Sync project provides the tools and methodology to keep your internal systems and data in sync with MITRE ATT&CK® releases. For example, if your organization is currently on v10.0 and you want to move to v13.0, then you would need to consult the ATT&CK release notes not just for the recent version, but also every version in between:
 
 * [v11 Release Notes](https://attack.mitre.org/resources/updates/updates-april-2022/index.html)
 * [v12 Release Notes](https://attack.mitre.org/resources/updates/updates-october-2022/index.html)
 * [v13 Release Notes](https://attack.mitre.org/resources/updates/updates-april-2023/index.html)
 
-That is a lot of cumulative change to keep track of! ATT&CK releases twice per year, so the longer you wait to upgrade, the more cost continues to pile up. The ATT&CK release notes enumerate all of the new and updated techniques, but lack a granular level of detail about what kinds of changes were made to techniques, which is an additional hurdle for upgrading.
+That is a lot of cumulative change to keep track of! ATT&CK releases twice per year, so the longer you wait to upgrade, the more cost and effort continues to pile up. The ATT&CK release notes enumerate all of the new and updated techniques, but lack a granular level of detail about what kinds of changes were made to techniques, which is an additional hurdle for upgrading.
 
 The ATT&CK Sync project tackles these problems to reduce the cost and effort to stay up to date with ATT&CK. The Center for Threat-Informed Defense uses ATT&CK Sync internally to keep our own projects up to date as efficiently as possible, e.g. [NIST 800-53 Mappings to ATT&CK](https://github.com/center-for-threat-informed-defense/attack-control-framework-mappings).
 
@@ -36,7 +36,7 @@ $ python -m attack_sync.generate_mapping_excel \
     data/nist800-53-r4-mappings-output.xlsx
 ```
 
-This command parses the specified JSON changelog, reads in the existing mappings Excel file, and creates a new Excel file containing the original mappings with the pertinent changes between ATT&CK v10.1 and v12.1 appended to each row. This script only reports changes in ATT&CK that are considered material to the 800-53 mappings project; for example it reports changes to descriptions, detections, and mitigations, but does not report changes in contributors, references, or other metadata.
+This command parses the specified JSON changelog, reads in the existing mappings Excel file, and creates a new Excel file containing the original mappings with the pertinent changes between ATT&CK v10.1 and v12.1 appended to each row. This script only reports changes in ATT&CK that are considered material to the 800-53 mappings project; for example, it reports changes to descriptions, detections, and mitigations, but does not report changes in contributors, references, or other metadata.
 
 <img width="1401" alt="Excel workbook containing mappings with ATT&CK changes appended to each row" src="https://user-images.githubusercontent.com/320904/236088132-3261b2f7-4f07-46e4-b44c-76c2ed07a724.png">
 
