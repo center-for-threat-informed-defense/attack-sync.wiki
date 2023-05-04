@@ -1,6 +1,6 @@
 Many organizations and cyber defenders, including the Center for Threat-Informed Defense (Center), build projects that depend in some way on MITRE ATT&CK®. Some projects map security control frameworks to ATT&CK techniques (e.g., the NIST SP 800-53 mappings) while others consume ATT&CK data for search and display purposes (e.g., Attack Flow and ATT&CK Powered Suit). These projects typically depend on a specific release of ATT&CK – generally whatever version of ATT&CK was current at the time that the project was being developed. The ATT&CK team typically releases new versions of ATT&CK twice per year and, as new versions of ATT&CK come out, these projects fall behind and become out-of-date. ATT&CK Sync has been developed to provide users of ATT&CK data with an efficient way to maintain currency of existing projects with releases of ATT&CK, keeping their threat-informed defense timely and relevant to emerging threats.
 
-**ATT&CK Sync Website User Guide**
+## **ATT&CK Sync Website User Guide**
 
 The [ATT&CK Sync website](https://center-for-threat-informed-defense.github.io/attack-sync/) allows users to easily access the deltas that they care about between two versions of ATT&CK. The resultant output assists with easily identifying changes between two versions of ATT&CK which is a valuable resource for migrating projects that depend on ATT&CK to the most recent or a newer version. 
 
@@ -11,17 +11,20 @@ From the home page, users are presented with a simple form. The following inform
 4. See Changes - Click this button to see the differences or delta between the selected original and updated versions.
 
 
+
 ![Example - ATT CK_Sync - ICS](https://user-images.githubusercontent.com/4438591/236341712-176b551b-0cc1-4229-81bb-0708c85cc19c.png)
 
 
 The user is then brought to differences summary displays, for different components of the ATT&CK knowledge base, such as Techniques, Groups, and Mitigations. For each, there is an option to "View Details", which results in the presentation of detailed changelogs showing the deltas as a list of changes that can be collapsed or expanded, with red and green shading to highlight text that has been added, changed, or removed.
 
 
+
 ![ICS_changelog](https://user-images.githubusercontent.com/4438591/236341863-afb65ea3-474d-4dc9-99e4-a45e34173382.png)
 
 
 
-**User Story**
+
+## **User Story**
 
 I have a set of cybersecurity controls mapped to ATT&CK for Enterprise vX. I would like to update them to map to a newer version of ATT&CK, vY.
 
