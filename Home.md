@@ -14,12 +14,12 @@ The ATT&CK Sync project was developed to address these challenges in order to pe
 
 The project includes the following resources:
 
-| Resource                                                                                        | Description                                                              |
-| ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| [ATT&CK Sync Website](https://center-for-threat-informed-defense.github.io/attack-sync/)        | An interactive website for detailed comparisons between ATT&CK versions. |
-| [Project Wiki](https://github.com/center-for-threat-informed-defense/attack-sync/wiki)          | The wiki contains project documentation: goals, tools, and methodology. (You're reading it right now!) |
-| [Case Study](https://github.com/center-for-threat-informed-defense/attack-sync/wiki/Case-Study:-NIST-800-53-Mappings) | Case study measuring efficiency gained from using ATT&CK Sync.           |
-| [Sample JSON Changelog](https://github.com/center-for-threat-informed-defense/attack-sync/wiki) | A sample machine-readable ATT&CK changelog.                              |
-| [Sample Excel Mappings](https://github.com/center-for-threat-informed-defense/attack-sync/wiki) | A sample mappings spreadsheet annotated with ATT&CK changes.             |
+| Resource                                                                                                                                       | Description                                                              |
+| ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| [ATT&CK Sync Website](https://center-for-threat-informed-defense.github.io/attack-sync/)                                                       | An interactive website for detailed comparisons between ATT&CK versions. |
+| [Project Wiki](https://github.com/center-for-threat-informed-defense/attack-sync/wiki)                                                         | The wiki contains project documentation: goals, tools, and methodology.  |
+| [Case Study](https://github.com/center-for-threat-informed-defense/attack-sync/wiki/Case-Study:-NIST-800-53-Mappings)                          | Case study measuring efficiency gained from using ATT&CK Sync.           |
+| [Sample JSON Changelog](https://github.com/center-for-threat-informed-defense/attack-sync/raw/main/samples/attack-changelog-v10.1-v12.1.json)  | A sample machine-readable ATT&CK changelog.                              |
+| [Sample Excel Mappings](https://github.com/center-for-threat-informed-defense/attack-sync/raw/main/samples/nist800-53-r5-mappings-output.xlsx) | A sample mappings spreadsheet annotated with ATT&CK changes.             |
 
 While the ATT&CK Sync project is focused on assisting any organization to update their existing projects that incorporate ATT&CK data sources to newer versions of ATT&CK, projects may have unique needs. There may be a need to customize the way the changelog is used, and custom code may need to be written to process the changelog. To help meet these needs for customization, the underlying code of the ATT&CK Sync Diff Tool is also available.
