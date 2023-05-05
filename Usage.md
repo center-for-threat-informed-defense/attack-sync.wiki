@@ -11,16 +11,17 @@ From the home page, users are presented with a simple form. The following inform
 4. See Changes - Click this button to see the differences or delta between the selected original and updated versions.
 
 
+<img width="1315" alt="CompareVersions" src="https://user-images.githubusercontent.com/4438591/236508988-00d0a9b8-e7a0-4988-b512-634de6adb0fc.png">
 
-![Example - ATT CK_Sync - ICS](https://user-images.githubusercontent.com/4438591/236341712-176b551b-0cc1-4229-81bb-0708c85cc19c.png)
 
 
 The user is then brought to differences summary displays, for different components of the ATT&CK knowledge base, such as Techniques, Groups, and Mitigations. For each, there is an option to "View Details", which results in the presentation of detailed changelogs showing the deltas as a list of changes that can be collapsed or expanded, with red and green shading to highlight text that has been added, changed, or removed.
 
 
+<img width="1339" alt="Deltas" src="https://user-images.githubusercontent.com/4438591/236509039-8a67eeb9-312e-4732-94c6-aa426148fbdc.png">
 
-![ICS_changelog](https://user-images.githubusercontent.com/4438591/236341863-afb65ea3-474d-4dc9-99e4-a45e34173382.png)
 
+<img width="1339" alt="Changelog" src="https://user-images.githubusercontent.com/4438591/236509067-9965ffa7-a160-47fc-a099-5b98d0f8f0b1.png">
 
 
 
