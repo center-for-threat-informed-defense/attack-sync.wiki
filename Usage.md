@@ -38,3 +38,8 @@ I have a set of cybersecurity controls mapped to ATT&CK for Enterprise vX. I wou
    c. Changed Mitigations, Techniques, and Sub-techniques (ID and Name)
       i. Changed fields, old and new
       ii. Specific changes to descriptions, highlighted green/red in the output
+
+## **Use Cases**
+
+![ATT CKSync-UseCases](https://github.com/center-for-threat-informed-defense/attack-sync/assets/4438591/c54981cf-2571-48a3-9d78-4744ed53f4fc)
+
