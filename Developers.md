@@ -80,7 +80,7 @@ Now you can open your browser to http://localhost:8000/public to view the site.
 
 To add a new version of ATT&CK, perform these steps:
 
-1. Bring in the latest version of the ATT&CK library, which contains the release info: `poetry update mitreattack-python`
+1. Bring in the latest version of the ATT&CK library, which contains the release info: `poetry add --group dev mitreattack-python@latest`
 2. Add the version to `versions` in `site_builder.py`.
 3. For major releases, update the ATT&CK badge in the README.
 
