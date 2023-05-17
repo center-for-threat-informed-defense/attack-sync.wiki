@@ -76,6 +76,13 @@ python -m http.server
 
 Now you can open your browser to http://localhost:8000/public to view the site.
 
+## Upgrading ATT&CK
+
+To add a new version of ATT&CK, perform these two steps:
+
+1. Bring in the latest version of the ATT&CK library, which contains the release info: `poetry update mitreattack-python`
+2. Add the version to `versions` in `site_builder.py`.
+
 # Debugging Tips
 
 ## Log Level
