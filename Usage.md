@@ -41,5 +41,6 @@ I have a set of cybersecurity controls mapped to ATT&CK for Enterprise vX. I wou
 
 ## **Use Cases**
 
-![ATT CKSync-UseCases](https://github.com/center-for-threat-informed-defense/attack-sync/assets/4438591/c54981cf-2571-48a3-9d78-4744ed53f4fc)
+The existing communities of ATT&CK users include many roles and responsibilities that incorporate the data provided in the ATT&CK knowledge base as a foundation for the development of specific threat models and methodologies in the private sector, government, and the cybersecurity product and service community. The following use cases are intended to capture the operational context associated with those users/roles consuming threat intelligence data into an operational environment, and how ATT&CK Sync can be used to reduce the burden on the community to develop their own solutions for staying up to date with ATT&CK releases – allowing users to focus on understanding how the changes to ATT&CK map to their specific environment and impact their existing projects.
 
+![ATTCKSync-UseCases](https://github.com/center-for-threat-informed-defense/attack-sync/assets/4438591/d71ba8f0-5824-4d0b-854d-401129f8dc12)
