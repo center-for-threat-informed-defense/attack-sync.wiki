@@ -1,3 +1,5 @@
+_If you prefer video, this same content is available [on YouTube](https://www.youtube.com/watch?v=bj6q7vaPxxY)._
+
 The primary goal of ATT&CK Sync is to reduce the effort required to stay in sync with new ATT&CK releases. In order to prove the concept, we use the Center’s [NIST 800-53 Mappings](https://github.com/center-for-threat-informed-defense/attack-control-framework-mappings) project as a case study. This project is an ideal case study because it contains a large number of mappings that depend on ATT&CK (over 9,000 line items). Furthermore, we have previously updated these mappings from v8.2 to v9.0 and from v9.0 to v10.1, which gives us empirical evidence about the cost and level of effort to conduct these upgrades. For this case study, we are migrating the mappings from v10.1 to v12.1.
 
 The concept of operation for this case study begins with the ATT&CK Sync changelog, which is created in a machine-readable format (JSON):
