@@ -33,10 +33,11 @@ $ poetry shell
 $ python -m attack_sync.generate_mapping_excel \
     samples/attack-changelog-v10.1-v12.1.json \
     data/nist800-53-r4-mappings.xlsx \
+    "E" "F" "K" \
     data/nist800-53-r4-mappings-output.xlsx
 ```
 
-This command parses the specified JSON changelog, reads in the existing mappings Excel file, and creates a new Excel file containing the original mappings with the pertinent changes between ATT&CK v10.1 and v12.1 appended to each row. This script only reports changes in ATT&CK that are considered material to the 800-53 mappings project; for example, it reports changes to descriptions, detections, and mitigations, but does not report changes in contributors, references, or other metadata.
+This command parses the specified JSON changelog, reads in the existing mappings Excel file, and creates a new Excel file containing the original mappings with the pertinent changes between ATT&CK v10.1 and v12.1 appended to each row. The arguments "E", "F", and "K" indicates which excel columns contain the ATT&CK ID, the ATT&CK name, and which column the diffs should start in. This script only reports changes in ATT&CK that are considered material to the security control mapping methodology: for example, it reports changes to descriptions, detections, and mitigations, but does not report changes in contributors, references, or other metadata.
 
 <img width="1401" alt="Excel workbook containing mappings with ATT&CK changes appended to each row" src="https://user-images.githubusercontent.com/320904/236088132-3261b2f7-4f07-46e4-b44c-76c2ed07a724.png">
 
