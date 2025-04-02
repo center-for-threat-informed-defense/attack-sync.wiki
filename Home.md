@@ -4,7 +4,7 @@
 
 Many organizations and cyber defenders, including the [Center for Threat-Informed Defense](https://mitre-engenuity.org/cybersecurity/center-for-threat-informed-defense/), build projects that depend in some way on MITRE ATT&CK®. Some projects map security control frameworks to ATT&CK techniques, while others consume ATT&CK data for search and display purposes. These projects typically depend on a specific release of ATT&CK – generally whatever version of ATT&CK was current at the time that the project was being developed. The ATT&CK team has a semiannual release cadence and, as new versions of ATT&CK come out, these projects fall behind and become out-of-date. The ATT&CK team publishes release notes and a script for comparing two versions of ATT&CK, which are a helpful start for consuming ATT&CK upgrades, but leave some room for further efficiencies. This led the Center to consider: how can existing projects be migrated from older versions of ATT&CK to the latest version, and how can this be done in an efficient manner? 
 
-<img width="668" alt="ATT&CK Sync Website" src="https://user-images.githubusercontent.com/320904/236089934-2f66852c-ab5e-4017-9e9b-5aeb91132433.png">
+<img width="1318" alt="ATT&CK Sync Website" src="https://github.com/user-attachments/assets/c1e46a6e-fb4e-4f6a-b0a3-2507e0b472bb" />
 
 *Jump to the [ATT&CK Sync Website](https://center-for-threat-informed-defense.github.io/attack-sync/).*
 
